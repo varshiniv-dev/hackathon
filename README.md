@@ -150,75 +150,61 @@ The project includes a Capacitor-based Android application structure.
 The frontend can be built and synchronized into the Android project for APK generation.
 
 ---
-
 ## 📸 Application Showcase
 
-AgriConnect AI is designed to simplify the journey from harvest planning to market selection. Explore the interface, recommendation workflow, and key application screens below.
+Explore the AgriConnect AI interface, from stakeholder login and farmer dashboards to intelligent market recommendations and route visualization.
 
-### 🔐 01. Login & Role-Based Access
+### 🔐 01. Login & Authentication
 
-A role-based entry point for the different stakeholders in the agricultural supply chain.
+The application provides a role-based login experience for different agricultural stakeholders.
 
 \<p align="center">
-&#x20; \<img src="assets/screenshots/01-login-page1.png" width="85%" alt="AgriConnect AI English Login"/>
-&#x20; \<br/>
-&#x20; \<b>English Interface\</b>
+&#x20; \<img src="assets/screenshots/01-login-page1.png" width="48%" alt="Login Page 1"/>
+&#x20; \<img src="assets/screenshots/01-login-page2.png" width="48%" alt="Login Page 2"/>
 \</p>
 
+### 🌾 02. Farmer Dashboard
+
+A centralized dashboard designed to help farmers access the platform's features and manage their agricultural activities.
+
 \<p align="center">
-&#x20; \<img src="assets/screenshots/01-login-page2.png" width="85%" alt="AgriConnect AI Kannada Login"/>
-&#x20; \<br/>
-&#x20; \<b>Kannada Interface\</b>
+&#x20; \<img src="assets/screenshots/02-farmer-dashboard.png" width="100%" alt="Farmer Dashboard"/>
 \</p>
 
----
+### 🏆 03. Market Recommendations
 
-### 🌱 02. Problem & Research
+View the recommended markets ranked according to estimated net returns, transportation distance, spoilage, and buyer trust.
 
-An overview of the challenges faced by smallholder farmers, including local market dependency, post-harvest spoilage, and limitations of existing agricultural platforms.
+\<p align="center">   \<img src="assets/screenshots/03-market-recommendations.png" width="100%" alt="Market Recommendations"/> \</p>
+
+### 📊 04. Market Comparison
+
+Compare different market options and evaluate their potential returns before making a selling decision.
 
 \<p align="center">
-&#x20; \<img src="assets/screenshots/03-farmer-dashboard.png" width="100%" alt="Problem and Research Dashboard"/>
+&#x20; \<img src="assets/screenshots/04-market-comparison.png" width="100%" alt="Market Comparison"/>
 \</p>
 
----
+### 🗺️ 05. Maps & Route Recommendation
 
-### ⚙️ 03. AI Net-Return Engine
+Visualize recommended routes and explore distance and estimated travel information for selected markets.
 
-Farmers can enter their crop type, harvest quantity, location, transportation rate, and buyer trust threshold.
+\<p align="center">   \<img src="assets/screenshots/05-maps-recommendation.png" width="100%" alt="Maps and Route Recommendation"/> \</p>
 
-The application uses these inputs to estimate spoilage and calculate potential net returns.
+### 🌍 06. Team INFRAMIND
 
-\<p align="center">   \<img src="assets/screenshots/04-market-comparision.png" width="100%" alt="Net Return Calculation Engine"/> \</p>
-
----
-
-### 🏆 04. Top 3 Market Recommendations
-
-The recommendation interface presents ranked market options with details such as modal price, distance, estimated spoilage, buyer trust, and net take-home value.
+Meet the team behind AgriConnect AI and our participation in LEAP Agritech Hackathon 2026.
 
 \<p align="center">
-&#x20; \<img src="assets/screenshots/03-market-recommendations.png" width="100%" alt="Top Three Market Recommendations"/>
+&#x20; \<img src="assets/screenshots/06-teammembers.png" width="100%" alt="Team INFRAMIND"/>
 \</p>
 
----
+### ಕನ್ನಡ 07. Kannada Language Support
 
-### 🗺️ 05. Google Maps Route & Navigation
-
-A route visualization showing the selected market destination, estimated travel distance, travel time, and transit information.
+AgriConnect AI includes a Kannada interface to make the platform more accessible to local farmers.
 
 \<p align="center">
-&#x20; \<img src="assets/screenshots/05-maps-recommendation.png" width="100%" alt="Google Maps Route Recommendation"/>
-\</p>
-
----
-
-### 🌍 06. Impact & Team
-
-AgriConnect AI focuses on economic, environmental, and social impact while bringing together the members of Team INFRAMIND.
-
-\<p align="center">
-&#x20; \<img src="assets/screenshots/06-teammembers.png" width="100%" alt="AgriConnect AI Impact and Team"/>
+&#x20; \<img src="assets/screenshots/07-kannada-interface.png" width="100%" alt="AgriConnect AI Kannada Interface"/>
 \</p>
 
 ---
