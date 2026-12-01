@@ -167,45 +167,45 @@ The application provides a role-based login experience for different agricultura
 
 A centralized dashboard designed to help farmers access the platform's features and manage their agricultural activities.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/02-farmer-dashboard.png" width="100%" alt="Farmer Dashboard"/>
-\</p>
+<p align="center">
+&#x20; <img src="assets/screenshots/02-farmer-dashboard.png" width="100%" alt="Farmer Dashboard"/>
+</p>
 
 ### 🏆 03. Market Recommendations
 
 View the recommended markets ranked according to estimated net returns, transportation distance, spoilage, and buyer trust.
 
-\<p align="center">   \<img src="assets/screenshots/03-market-recommendations.png" width="100%" alt="Market Recommendations"/> \</p>
+<p align="center">   <img src="assets/screenshots/03-market-recommendations.png" width="100%" alt="Market Recommendations"/> </p>
 
 ### 📊 04. Market Comparison
 
 Compare different market options and evaluate their potential returns before making a selling decision.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/04-market-comparison.png" width="100%" alt="Market Comparison"/>
-\</p>
+<p align="center">
+&#x20; <img src="assets/screenshots/04-market-comparison.png" width="100%" alt="Market Comparison"/>
+</p>
 
 ### 🗺️ 05. Maps & Route Recommendation
 
 Visualize recommended routes and explore distance and estimated travel information for selected markets.
 
-\<p align="center">   \<img src="assets/screenshots/05-maps-recommendation.png" width="100%" alt="Maps and Route Recommendation"/> \</p>
+<p align="center">   <img src="assets/screenshots/05-maps-recommendation.png" width="100%" alt="Maps and Route Recommendation"/> </p>
 
 ### 🌍 06. Team INFRAMIND
 
 Meet the team behind AgriConnect AI and our participation in LEAP Agritech Hackathon 2026.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/06-teammembers.png" width="100%" alt="Team INFRAMIND"/>
-\</p>
+<p align="center">
+&#x20; <img src="assets/screenshots/06-teammembers.png" width="100%" alt="Team INFRAMIND"/>
+</p>
 
 ### ಕನ್ನಡ 07. Kannada Language Support
 
 AgriConnect AI includes a Kannada interface to make the platform more accessible to local farmers.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/07-kannada-interface.png" width="100%" alt="AgriConnect AI Kannada Interface"/>
-\</p>
+<p align="center">
+&#x20; <img src="assets/screenshots/07-kannada-interface.png" width="100%" alt="AgriConnect AI Kannada Interface"/>
+</p>
 
 ---
 
