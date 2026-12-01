@@ -151,6 +151,79 @@ The frontend can be built and synchronized into the Android project for APK gene
 
 ---
 
+## 📸 Application Showcase
+
+AgriConnect AI is designed to simplify the journey from harvest planning to market selection. Explore the interface, recommendation workflow, and key application screens below.
+
+### 🔐 01. Login & Role-Based Access
+
+A role-based entry point for the different stakeholders in the agricultural supply chain.
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/01-login-page1.png" width="85%" alt="AgriConnect AI English Login"/>
+&#x20; \<br/>
+&#x20; \<b>English Interface\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/01-login-page2.png" width="85%" alt="AgriConnect AI Kannada Login"/>
+&#x20; \<br/>
+&#x20; \<b>Kannada Interface\</b>
+\</p>
+
+---
+
+### 🌱 02. Problem & Research
+
+An overview of the challenges faced by smallholder farmers, including local market dependency, post-harvest spoilage, and limitations of existing agricultural platforms.
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/03-farmer-dashboard.png" width="100%" alt="Problem and Research Dashboard"/>
+\</p>
+
+---
+
+### ⚙️ 03. AI Net-Return Engine
+
+Farmers can enter their crop type, harvest quantity, location, transportation rate, and buyer trust threshold.
+
+The application uses these inputs to estimate spoilage and calculate potential net returns.
+
+\<p align="center">   \<img src="assets/screenshots/04-market-comparision.png" width="100%" alt="Net Return Calculation Engine"/> \</p>
+
+---
+
+### 🏆 04. Top 3 Market Recommendations
+
+The recommendation interface presents ranked market options with details such as modal price, distance, estimated spoilage, buyer trust, and net take-home value.
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/03-market-recommendations.png" width="100%" alt="Top Three Market Recommendations"/>
+\</p>
+
+---
+
+### 🗺️ 05. Google Maps Route & Navigation
+
+A route visualization showing the selected market destination, estimated travel distance, travel time, and transit information.
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/05-maps-recommendation.png" width="100%" alt="Google Maps Route Recommendation"/>
+\</p>
+
+---
+
+### 🌍 06. Impact & Team
+
+AgriConnect AI focuses on economic, environmental, and social impact while bringing together the members of Team INFRAMIND.
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/06-teammembers.png" width="100%" alt="AgriConnect AI Impact and Team"/>
+\</p>
+
+---
+
+
 ## 🧠 How the Recommendation Engine Works
 
 The recommendation process follows a simple calculation pipeline.
